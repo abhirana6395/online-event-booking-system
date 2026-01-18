@@ -1,0 +1,2 @@
+- [x] Fix template literals in StatCard component (className and value props)
+- [x] Add null check for data after loading to prevent errors
